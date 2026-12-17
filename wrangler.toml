@@ -1,0 +1,12 @@
+name = "cfnext"
+main = "CFNext-小说混淆版.js"
+compatibility_date = "2025-09-01"
+compatibility_flags = ["allow_eval_during_startup"]
+
+[[kv_namespaces]]
+binding = "K"
+id = "7618c9f20c7240be8711b092592b7645"
+
+[vars]
+L = "nextkit"
+U = "a9bccba6-6b8a-46f8-a230-05aeeae4687f"
